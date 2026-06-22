@@ -1,0 +1,36 @@
+.lowest-delivery {
+    margin-top: 16px;
+    padding: 14px 16px;
+    border: 1px solid #d8d8d8;
+    background: #f8f8f8;
+    font-size: 14px;
+}
+
+.lowest-delivery__label {
+    margin-right: 6px;
+}
+
+.lowest-delivery__price {
+    font-size: 16px;
+}
+
+.lowest-delivery--success {
+    border-color: #c8e6c9;
+    background: #f1f8f1;
+}
+
+.lowest-delivery--warning {
+    border-color: #ffe0a3;
+    background: #fff8e5;
+}
+
+.lowest-delivery--info {
+    border-color: #cfe2ff;
+    background: #f0f6ff;
+}
+
+.lowest-delivery__carrier {
+    margin-top: 6px;
+    font-size: 13px;
+    color: #555;
+}

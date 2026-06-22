@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>lowestdelivery</name>
+    <displayName><![CDATA[Lowest delivery cost]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Displays the lowest possible delivery cost on product page.]]></description>
+    <author><![CDATA[Recruitment Task]]></author>
+    <tab><![CDATA[front_office_features]]></tab>
+    <is_configurable>0</is_configurable>
+    <need_instance>0</need_instance>
+</module>
